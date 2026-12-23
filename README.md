@@ -95,7 +95,3 @@ Latency in ms, median / p95, workstation GPU 1, one image at a time, model loade
 ## Limitations
 
 Single training runs (UNet++ runs differ by about 3 Dice points on BrEaST); BrEaST influenced development; the ensemble cannot be assessed on BUS-BRA validation without leakage; the single-model choice is weak; latencies are for this workstation and GPU; UNet++ seeds do not guarantee identical numbers on other hardware or library versions.
-
-## Next steps
-
-Choose a configuration and test it in the robotic simulation; study how far the segmentation update rate can be reduced, especially during probe movement.
