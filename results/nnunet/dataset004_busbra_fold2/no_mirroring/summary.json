@@ -1,0 +1,30 @@
+{
+  "n_images": 374,
+  "mean_percent": {
+    "dice": 90.71621409384238,
+    "iou": 83.78556886289853,
+    "precision": 91.57074890180368,
+    "recall": 91.3595608710653,
+    "specificity": 99.31843147350634,
+    "accuracy": 98.56464895972594
+  },
+  "dice_distribution": {
+    "std": 0.07933648076797802,
+    "median": 0.9298589613776163,
+    "p25": 0.8916113900491267,
+    "p75": 0.9519684765832634,
+    "min": 0.19011667810569663,
+    "max": 0.9828058808871168,
+    "n_dice_ge_0.8": 349,
+    "n_dice_lt_0.5": 4,
+    "note": "population std (ddof=0)"
+  },
+  "n_empty_predictions_on_lesion_images": 0,
+  "mean_precision_percent_nonempty_predictions": 91.57074890180368,
+  "lesion_free_images": {
+    "n": 0,
+    "n_with_any_prediction": 0,
+    "details": []
+  },
+  "skipped_shape_mismatch": []
+}

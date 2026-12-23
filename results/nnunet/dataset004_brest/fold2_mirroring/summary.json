@@ -1,0 +1,47 @@
+{
+  "n_images": 252,
+  "mean_percent": {
+    "dice": 77.31569522497264,
+    "iou": 67.67260280504145,
+    "precision": 82.78188550820623,
+    "recall": 78.9400521475377,
+    "specificity": 98.22694180403556,
+    "accuracy": 96.46118164062499
+  },
+  "dice_distribution": {
+    "std": 0.23770152847604437,
+    "median": 0.8656352079795723,
+    "p25": 0.7705880211803166,
+    "p75": 0.9163949874423944,
+    "min": 0.0,
+    "max": 0.9693153741930342,
+    "n_dice_ge_0.8": 174,
+    "n_dice_lt_0.5": 31,
+    "note": "population std (ddof=0)"
+  },
+  "n_empty_predictions_on_lesion_images": 0,
+  "mean_precision_percent_nonempty_predictions": 82.78188550820623,
+  "lesion_free_images": {
+    "n": 4,
+    "n_with_any_prediction": 4,
+    "details": [
+      {
+        "image": "breast_case045.nii.gz",
+        "pred_pixels": 15047
+      },
+      {
+        "image": "breast_case061.nii.gz",
+        "pred_pixels": 29618
+      },
+      {
+        "image": "breast_case209.nii.gz",
+        "pred_pixels": 2058
+      },
+      {
+        "image": "breast_case213.nii.gz",
+        "pred_pixels": 5740
+      }
+    ]
+  },
+  "skipped_shape_mismatch": []
+}

@@ -1,0 +1,12 @@
+Fri Dec 11 12:35:02 PM CET 2026
+Python 3.12.3
+nibabel                       5.4.2
+nnunetv2                      2.8.1
+numpy                         2.5.0
+opencv-python                 4.13.0.92
+simpleitk                     2.5.5
+torch                         2.12.1
+tqdm                          4.68.3
+index, name, driver_version
+0, NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 580.173.02
+1, NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 580.173.02

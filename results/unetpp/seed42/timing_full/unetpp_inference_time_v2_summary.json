@@ -1,0 +1,90 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+  "cuda_visible_devices": "1",
+  "torch": "2.12.1+cu130",
+  "input": "1x1x256x256, batch size 1",
+  "weights": "/home/fatmanur.birinci/codes/unetpp/results_seed42/best_model_fold4.pth",
+  "n_images": 256,
+  "n_warmup": 10,
+  "repeats": 3,
+  "configs": {
+    "single_pass": {
+      "tta": false,
+      "pre_ms": {
+        "n": 768,
+        "mean_ms": 0.10994921875000001,
+        "std_ms": 0.012473671205702907,
+        "median_ms": 0.108,
+        "p95_ms": 0.131,
+        "min_ms": 0.083,
+        "max_ms": 0.146
+      },
+      "net_ms": {
+        "n": 768,
+        "mean_ms": 2.135200520833333,
+        "std_ms": 0.02198209261107927,
+        "median_ms": 2.131,
+        "p95_ms": 2.15665,
+        "min_ms": 2.112,
+        "max_ms": 2.356
+      },
+      "post_ms": {
+        "n": 768,
+        "mean_ms": 0.08909114583333333,
+        "std_ms": 0.007184475794173571,
+        "median_ms": 0.087,
+        "p95_ms": 0.104,
+        "min_ms": 0.074,
+        "max_ms": 0.136
+      },
+      "end_to_end_ms": {
+        "n": 768,
+        "mean_ms": 2.33424609375,
+        "std_ms": 0.030114678562945755,
+        "median_ms": 2.329,
+        "p95_ms": 2.3752999999999997,
+        "min_ms": 2.29,
+        "max_ms": 2.598
+      }
+    },
+    "tta4_post": {
+      "tta": true,
+      "pre_ms": {
+        "n": 768,
+        "mean_ms": 0.11563932291666668,
+        "std_ms": 0.012514215481798749,
+        "median_ms": 0.113,
+        "p95_ms": 0.135,
+        "min_ms": 0.088,
+        "max_ms": 0.165
+      },
+      "net_ms": {
+        "n": 768,
+        "mean_ms": 8.405010416666666,
+        "std_ms": 0.022575738171609263,
+        "median_ms": 8.402,
+        "p95_ms": 8.434,
+        "min_ms": 8.369,
+        "max_ms": 8.699
+      },
+      "post_ms": {
+        "n": 768,
+        "mean_ms": 0.148015625,
+        "std_ms": 0.011913633018215238,
+        "median_ms": 0.144,
+        "p95_ms": 0.169,
+        "min_ms": 0.128,
+        "max_ms": 0.269
+      },
+      "end_to_end_ms": {
+        "n": 768,
+        "mean_ms": 8.668635416666667,
+        "std_ms": 0.031819721607200174,
+        "median_ms": 8.665,
+        "p95_ms": 8.71665,
+        "min_ms": 8.6,
+        "max_ms": 8.992
+      }
+    }
+  }
+}

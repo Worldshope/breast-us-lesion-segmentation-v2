@@ -1,0 +1,22 @@
+Distribution statistics (per-image values; Dice and IoU as stored by the evaluation scripts)
+
+nnU-Net, BrEaST (252 images with lesion masks)
+Ensemble + mirroring - Dice                    n= 252 mean=0.7726 median=0.8766 p5=0.1200 p25=0.7737 p75=0.9203 min=0.0000 <0.5:36 >=0.8:177
+Ensemble + mirroring - IoU                     n= 252 mean=0.6798 median=0.7802 p5=0.0639 p25=0.6309 p75=0.8524 min=0.0000 <0.5:44 >=0.8:108
+Ensemble, no mirroring - Dice                  n= 252 mean=0.7664 median=0.8712 p5=0.1185 p25=0.7597 p75=0.9161 min=0.0000 <0.5:36 >=0.8:175
+Ensemble, no mirroring - IoU                   n= 252 mean=0.6720 median=0.7717 p5=0.0630 p25=0.6126 p75=0.8452 min=0.0000 <0.5:46 >=0.8:105
+Single model + mirroring - Dice                n= 252 mean=0.7732 median=0.8656 p5=0.1317 p25=0.7706 p75=0.9164 min=0.0000 <0.5:31 >=0.8:174
+Single model + mirroring - IoU                 n= 252 mean=0.6767 median=0.7631 p5=0.0705 p25=0.6268 p75=0.8457 min=0.0000 <0.5:45 >=0.8:98
+Single model, no mirroring - Dice              n= 252 mean=0.7573 median=0.8582 p5=0.1096 p25=0.7286 p75=0.9121 min=0.0000 <0.5:37 >=0.8:171
+Single model, no mirroring - IoU               n= 252 mean=0.6597 median=0.7516 p5=0.0580 p25=0.5731 p75=0.8385 min=0.0000 <0.5:51 >=0.8:89
+
+nnU-Net, BUS-BRA validation, fold 2 (374 images)
+Fold 2, mirroring - Dice                       n= 374 mean=0.9140 median=0.9351 p5=0.7929 p25=0.9011 p75=0.9559 min=0.2000 <0.5:4 >=0.8:353
+Fold 2, mirroring - IoU                        n= 374 mean=0.8487 median=0.8781 p5=0.6569 p25=0.8201 p75=0.9156 min=0.1111 <0.5:6 >=0.8:297
+Fold 2, no mirroring - Dice                    n= 374 mean=0.9072 median=0.9299 p5=0.7785 p25=0.8916 p75=0.9520 min=0.1901 <0.5:4 >=0.8:349
+Fold 2, no mirroring - IoU                     n= 374 mean=0.8379 median=0.8689 p5=0.6373 p25=0.8044 p75=0.9083 min=0.1050 <0.5:7 >=0.8:289
+
+UNet++ (final seeded run, fold 4, TTA + post-processing), BrEaST (252 images)
+UNet++ - Dice                                  n= 252 mean=0.7597 median=0.8718 p5=0.0000 p25=0.7617 p75=0.9240 min=0.0000 <0.5:38 >=0.8:174
+UNet++ - IoU (derived from Dice)               n= 252 mean=0.6701 median=0.7728 p5=0.0000 p25=0.6152 p75=0.8587 min=0.0000 <0.5:49 >=0.8:109
+UNet++ images with Dice exactly 0: 15

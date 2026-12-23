@@ -1,0 +1,45 @@
+{
+  "seed": 42,
+  "deterministic_settings": true,
+  "folds": [
+    {
+      "fold": 1,
+      "best_dice": 0.8956693083523436,
+      "best_fg_dice": 0.8956693083523436,
+      "best_bg_dice": 0.98924982706283,
+      "best_epoch": 23
+    },
+    {
+      "fold": 2,
+      "best_dice": 0.9000348342399214,
+      "best_fg_dice": 0.9000348342399214,
+      "best_bg_dice": 0.9905047089324714,
+      "best_epoch": 18
+    },
+    {
+      "fold": 3,
+      "best_dice": 0.8843082865656356,
+      "best_fg_dice": 0.8843082865656356,
+      "best_bg_dice": 0.988548344482641,
+      "best_epoch": 10
+    },
+    {
+      "fold": 4,
+      "best_dice": 0.9102180480629534,
+      "best_fg_dice": 0.9102180480629534,
+      "best_bg_dice": 0.9918942313927871,
+      "best_epoch": 27
+    },
+    {
+      "fold": 5,
+      "best_dice": 0.898651181348686,
+      "best_fg_dice": 0.898651181348686,
+      "best_bg_dice": 0.990363378668092,
+      "best_epoch": 14
+    }
+  ],
+  "mean_dice": 0.897776331713908,
+  "std_dice": 0.008324545498892577,
+  "best_fold": 4,
+  "best_checkpoint": "best_model_fold4.pth"
+}
